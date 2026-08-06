@@ -267,14 +267,14 @@ button { font: inherit; color: inherit; }
   letter-spacing: -.02em;
   margin-right: auto;
 }
+/* Логотип-картинка. Чтобы подставить свой файл — замените assets/logo.svg
+   (или укажите свой путь в src, разметка в шапке и в футере). */
 .logo__mark {
-  width: 30px; height: 30px;
-  display: grid; place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
   border-radius: var(--r-sm);
-  background: var(--white);
-  color: var(--on-white);
 }
-.logo__mark svg { width: 17px; height: 17px; }
 
 .header__nav {
   display: flex;
@@ -527,10 +527,16 @@ button { font: inherit; color: inherit; }
 }
 .card:hover::before { opacity: .8; }
 
+/* Иконка, заголовок и номер — одной строкой */
+.card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
 .card__num {
-  position: absolute;
-  top: var(--space-5);
-  right: var(--space-5);
+  flex: none;
   font-family: var(--font-display);
   font-size: .8rem;
   font-weight: 700;
@@ -542,17 +548,18 @@ button { font: inherit; color: inherit; }
   display: grid;
   place-items: center;
   width: 44px; height: 44px;
+  flex: none;
   border-radius: var(--r-sm);
   border: 1px solid var(--accent-line);
   background: var(--accent-soft);
   color: var(--accent);
-  margin-bottom: var(--space-5);
 }
 .card__icon svg { width: 22px; height: 22px; }
 
 .card__title {
+  flex: 1 1 auto;
+  min-width: 0;
   font-size: 1.16rem;
-  margin-bottom: var(--space-3);
   letter-spacing: -.02em;
 }
 .card__text {
@@ -1114,15 +1121,7 @@ button { font: inherit; color: inherit; }
   .about { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-8); }
   .about__head { max-width: none; }
 
-  .card--featured {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: start;
-    gap: var(--space-5);
-  }
-  .card--featured .card__icon { margin-bottom: 0; }
-  .card--featured .card__text { max-width: 68ch; }
-  .card--featured .card__num { top: var(--space-6); }
+  .card--featured .card__text { max-width: 72ch; }
 
   .eval { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: var(--space-5); }
   .price-card, .checklist { padding: var(--space-7); }
@@ -1132,8 +1131,8 @@ button { font: inherit; color: inherit; }
 @media (max-width: 480px) {
   .hero__actions { flex-direction: column; align-items: stretch; }
   .hero__actions .btn { width: 100%; }
-  .card__num { position: static; display: block; margin-bottom: var(--space-3); }
-  .card__icon { margin-bottom: var(--space-4); }
+  .card__head { gap: var(--space-3); }
+  .card__title { font-size: 1.08rem; }
 }
 
 /* ── СНИЖЕННАЯ АНИМАЦИЯ ────────────────────────────────────────── */

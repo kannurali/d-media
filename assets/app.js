@@ -6,10 +6,10 @@
 
 const CONFIG = {
   /* Ник менеджера в Telegram, БЕЗ символа @ */
-  telegramManager: 'your_tag',
+  telegramManager: 'ReachMedias',
 
-  /* Почта для связи */
-  email: 'your@email.com',
+  /* Почта для связи. Пустая строка — блок с почтой просто не показывается. */
+  email: '',
 
   /* Шаблон заявки. {name}, {channel} и {contact} подставляются автоматически.
      Строка с {contact} выбрасывается целиком, если поле оставили пустым. */
@@ -40,12 +40,19 @@ function initContactLinks() {
     el.textContent = '@' + CONFIG.telegramManager;
   });
 
+  /* Почта показывается только если она задана — пустой плейсхолдер хуже,
+     чем отсутствие строки. */
+  const hasEmail = typeof CONFIG.email === 'string' && CONFIG.email.indexOf('@') > 0;
+
   document.querySelectorAll('[data-email]').forEach(function (el) {
+    if (!hasEmail) { el.remove(); return; }
     el.setAttribute('href', 'mailto:' + CONFIG.email);
   });
-  document.querySelectorAll('[data-email-label]').forEach(function (el) {
-    el.textContent = CONFIG.email;
-  });
+  if (hasEmail) {
+    document.querySelectorAll('[data-email-label]').forEach(function (el) {
+      el.textContent = CONFIG.email;
+    });
+  }
 }
 
 /* ── Год в футере ──────────────────────────────────────────────── */
