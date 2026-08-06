@@ -20,10 +20,14 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630"> -->
 
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- ?v=N в конце ссылок — против кэша браузера.
+     GitHub Pages разрешает держать файлы 10 минут, из-за чего после деплоя
+     может собраться новый HTML со старым CSS. Меняйте номер при каждой правке
+     styles.css, app.js или логотипа — тогда браузер гарантированно возьмёт свежий файл. -->
+<link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=2">
 
 <script type="application/ld+json">
 {
@@ -50,7 +54,7 @@
 <header class="site-header" id="site-header">
   <div class="container header__inner">
     <a class="logo" href="#top" aria-label="Reach Media — на главную">
-      <img class="logo__mark" src="assets/logo.svg" alt="" width="34" height="34" decoding="async">
+      <img class="logo__mark" src="assets/logo.svg?v=2" alt="" width="34" height="34" decoding="async">
       <span class="logo__text">Reach&nbsp;Media</span>
     </a>
 
@@ -619,7 +623,7 @@
 
     <div class="footer__brand">
       <a class="logo" href="#top" aria-label="Reach Media — наверх">
-        <img class="logo__mark" src="assets/logo.svg" alt="" width="34" height="34" decoding="async">
+        <img class="logo__mark" src="assets/logo.svg?v=2" alt="" width="34" height="34" decoding="async">
         <span class="logo__text">Reach&nbsp;Media</span>
       </a>
       <p class="footer__tagline">Это про результат, а&nbsp;не про слова.</p>
@@ -663,6 +667,6 @@
   </div>
 </footer>
 
-<script src="assets/app.js" defer></script>
+<script src="assets/app.js?v=2" defer></script>
 </body>
 </html>
