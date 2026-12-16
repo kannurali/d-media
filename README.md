@@ -9,13 +9,13 @@
 
 ### 1. Telegram и почта
 
-Telegram пока **старый**: `@ReachMedias`. Он виден в футере, и на него
-уходят заявки из формы. Когда появится аккаунт D.MEDIA, откройте
+Telegram менеджера: `@Reklama_Dmitry`. Он виден в футере, и в чат с ним
+уходят заявки из формы. Чтобы поменять ник или добавить почту, откройте
 `assets/app.js`, блок настроек в начале файла:
 
 ```js
 const CONFIG = {
-  telegramManager: 'ReachMedias',   // ← ник БЕЗ символа @
+  telegramManager: 'Reklama_Dmitry', // ← ник БЕЗ символа @
   email: '',                        // ← впишите почту, строка в футере появится сама
   ...
 };
@@ -216,14 +216,14 @@ npx vercel --prod
 **Насовсем** — в `index.html` к ссылкам на файлы приписан номер версии:
 
 ```html
-<link rel="stylesheet" href="assets/styles.css?v=3">
-<script src="assets/app.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=4">
+<script src="assets/app.js?v=4" defer></script>
 ```
 
-Для браузера `styles.css?v=3` и `styles.css?v=4` — разные адреса, старый кэш
+Для браузера `styles.css?v=4` и `styles.css?v=5` — разные адреса, старый кэш
 не подходит по определению. **Меняйте номер на следующий каждый раз, когда
 правите CSS, JS или логотип** — проще всего заменить по всему `index.html`
-`?v=3` на `?v=4`.
+`?v=4` на `?v=5`.
 
 ---
 
