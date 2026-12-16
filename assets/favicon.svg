@@ -1,23 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" >
+  <!-- D.MEDIA — векторная версия логотипа: зелёный скруглённый квадрат,
+       круг из горизонтальных полос со свечением и белая «D». -->
   <defs>
-    <linearGradient id="fv-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4B5FD4"/>
-      <stop offset="1" stop-color="#3A46AE"/>
-    </linearGradient>
-    <radialGradient id="fv-glow" cx="50%" cy="47%" r="48%">
-      <stop offset="0"    stop-color="#DCE6FF" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#4B5FD4" stop-opacity="0"/>
+    <radialGradient id="dm-bg" cx="50%" cy="50%" r="72%">
+      <stop offset="0"   stop-color="#4DA939"/>
+      <stop offset=".45" stop-color="#2E6B23"/>
+      <stop offset="1"   stop-color="#153612"/>
     </radialGradient>
-    <mask id="fv-letter">
-      <g fill="#fff">
-        <rect x="141" y="128" width="74" height="256"/>
-        <path d="M197 128h80a77 77 0 0 1 0 154h-80z"/>
-        <path d="m239 264 68-18 64 138h-74z"/>
-      </g>
-      <path d="M215 186h62a22 22 0 0 1 0 44h-62z" fill="#000"/>
-    </mask>
+
+    <clipPath id="dm-circle">
+      <circle cx="626" cy="625" r="467"/>
+    </clipPath>
+
+    <filter id="dm-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <g id="dm-bars">
+      <rect x="100" y="150" width="1100" height="76"/>
+      <path d="M100 282h614l5 53H100z"/>
+      <path d="M809 282h391v72H822z"/>
+      <path d="M100 382h198l-3 61H100z"/>
+      <path d="M936 427h264v87H937z"/>
+      <path d="M100 506h195v73H100z"/>
+      <path d="M936 590h264v89H936z"/>
+      <path d="M100 638h192l5 77H100z"/>
+      <path d="M935 754h265v85H934z"/>
+      <path d="M100 782h201l6 61H100z"/>
+      <path d="M100 898h280l7 57H100z"/>
+      <path d="M481 906h719v50H482z"/>
+      <rect x="100" y="1010" width="1100" height="90"/>
+    </g>
+
+    <path id="dm-letter" fill-rule="evenodd"
+          d="M414 427H680A172 172 0 0 1 852 599V664A172 172 0 0 1 680 836H414Z
+             M509 512V752H667A90 90 0 0 0 757 662V602A90 90 0 0 0 667 512Z"/>
   </defs>
-  <rect width="512" height="512" rx="96" fill="url(#fv-bg)"/>
-  <rect width="512" height="512" rx="96" fill="url(#fv-glow)"/>
-  <rect width="512" height="512" fill="#fff" mask="url(#fv-letter)"/>
+
+  <rect width="1254" height="1254" rx="250" fill="url(#dm-bg)"/>
+
+  <!-- свечение под полосами и буквой -->
+  <g clip-path="url(#dm-circle)" fill="#79F74B" opacity=".55" filter="url(#dm-glow)">
+    <use href="#dm-bars"/>
+  </g>
+  <use href="#dm-letter" fill="#9CFF7A" opacity=".5" filter="url(#dm-glow)"/>
+
+  <g clip-path="url(#dm-circle)" fill="#79F74B">
+    <use href="#dm-bars"/>
+  </g>
+  <use href="#dm-letter" fill="#FFFFFF"/>
 </svg>

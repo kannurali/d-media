@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reach Media — рекламное агентство полного цикла для Telegram</title>
-<meta name="description" content="Reach Media — рекламное агентство полного цикла. Работаем с Telegram и медиа-проектами: менеджмент, закуп рекламы, копирайтинг, администрирование, работа под ключ. Более 300 000 охватов в сети проектов.">
-<meta name="theme-color" content="#071426">
+<title>D.MEDIA — рекламное и медиа-агентство: оценка, развитие и монетизация проектов</title>
+<meta name="description" content="D.MEDIA — рекламное и медиа-агентство с персональным менеджером. Оценка и аудит проектов, развитие и ведение, рекламные стратегии, креативы, инфлюенс-маркетинг и рекламный менеджмент. Более 300 000 охватов в сети проектов.">
+<meta name="theme-color" content="#06130B">
 <meta name="color-scheme" content="dark">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:site_name" content="Reach Media">
-<meta property="og:title" content="Reach Media — рекламное агентство полного цикла">
-<meta property="og:description" content="Развиваем и монетизируем Telegram-проекты. Более 300 000 охватов в сети проектов. Работа начинается с оценки — от 500 ₽.">
+<meta property="og:site_name" content="D.MEDIA">
+<meta property="og:title" content="D.MEDIA — рекламное и медиа-агентство">
+<meta property="og:description" content="Оцениваем, развиваем и монетизируем Telegram-каналы, блоги и цифровые проекты. Персональный менеджер, базовая оценка — бесплатно.">
 <meta name="twitter:card" content="summary">
 <!-- Картинка превью для Telegram/соцсетей. Положите файл 1200×630 в assets/og.png и раскомментируйте:
 <meta property="og:image" content="https://ВАШ-ДОМЕН/assets/og.png">
@@ -24,45 +24,95 @@
      GitHub Pages разрешает держать файлы 10 минут, из-за чего после деплоя
      может собраться новый HTML со старым CSS. Меняйте номер при каждой правке
      styles.css, app.js или логотипа — тогда браузер гарантированно возьмёт свежий файл. -->
-<link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
 <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=2">
+<link rel="stylesheet" href="assets/styles.css?v=3">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "Reach Media",
-  "description": "Рекламное агентство полного цикла. Развитие и монетизация Telegram-проектов: менеджмент, закуп рекламы, копирайтинг, администрирование, работа под ключ.",
+  "name": "D.MEDIA",
+  "description": "Рекламное и медиа-агентство: персональный менеджмент, продвижение, аналитика и развитие цифровых проектов.",
   "areaServed": "RU",
-  "serviceType": ["Менеджмент Telegram-проектов", "Закуп рекламы", "Копирайтинг", "Администрирование каналов", "Работа под ключ"],
-  "offers": {
-    "@type": "Offer",
-    "name": "Оценка Telegram-проекта",
-    "priceCurrency": "RUB",
-    "price": "500",
-    "description": "Обязательная оценка проекта перед началом сотрудничества: анализ канала, разбор аудитории, оценка монетизации, стратегия продвижения и план действий."
-  }
+  "serviceType": [
+    "Оценка и аудит проектов",
+    "Запуск медиа-проектов с нуля",
+    "Персональный менеджмент",
+    "Развитие и ведение проектов",
+    "Работа с закупщиками и поставщиками",
+    "Рекламный менеджмент и монетизация",
+    "Рекламные стратегии и продвижение",
+    "Рекламные креативы",
+    "Инфлюенс-маркетинг"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Базовая оценка проекта",
+      "priceCurrency": "RUB",
+      "price": "0",
+      "description": "Общая оценка состояния проекта, его сильных сторон и перспектив."
+    },
+    {
+      "@type": "Offer",
+      "name": "Расширенный аудит проекта",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "RUB",
+        "minPrice": "500",
+        "maxPrice": "2500"
+      },
+      "description": "Подробный анализ проекта, ошибки и слабые места, рекомендации по развитию и монетизации."
+    }
+  ]
 }
 </script>
 </head>
 <body>
 
+<!-- Графика логотипа для повторного использования на странице (hero, водяной знак).
+     Не display:none — иначе в части браузеров ломается clipPath. -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="dm-clip"><circle cx="626" cy="625" r="467"/></clipPath>
+    <g id="dm-stripes" clip-path="url(#dm-clip)">
+      <rect x="100" y="150" width="1100" height="76"/>
+      <path d="M100 282h614l5 53H100z"/>
+      <path d="M809 282h391v72H822z"/>
+      <path d="M100 382h198l-3 61H100z"/>
+      <path d="M936 427h264v87H937z"/>
+      <path d="M100 506h195v73H100z"/>
+      <path d="M936 590h264v89H936z"/>
+      <path d="M100 638h192l5 77H100z"/>
+      <path d="M935 754h265v85H934z"/>
+      <path d="M100 782h201l6 61H100z"/>
+      <path d="M100 898h280l7 57H100z"/>
+      <path d="M481 906h719v50H482z"/>
+      <rect x="100" y="1010" width="1100" height="90"/>
+    </g>
+    <path id="dm-d" fill-rule="evenodd"
+          d="M414 427H680A172 172 0 0 1 852 599V664A172 172 0 0 1 680 836H414Z
+             M509 512V752H667A90 90 0 0 0 757 662V602A90 90 0 0 0 667 512Z"/>
+  </defs>
+</svg>
+
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 
 <header class="site-header" id="site-header">
   <div class="container header__inner">
-    <a class="logo" href="#top" aria-label="Reach Media — на главную">
-      <img class="logo__mark" src="assets/logo.svg?v=2" alt="" width="34" height="34" decoding="async">
-      <span class="logo__text">Reach&nbsp;Media</span>
+    <a class="logo" href="#top" aria-label="D.MEDIA — на главную">
+      <img class="logo__mark" src="assets/logo.svg?v=3" alt="" width="34" height="34" decoding="async">
+      <span class="logo__text">D.MEDIA</span>
     </a>
 
     <nav class="header__nav" aria-label="Основная навигация">
       <a href="#about">О нас</a>
       <a href="#services">Услуги</a>
       <a href="#evaluation">Оценка</a>
-      <a href="#why">Почему мы</a>
+      <a href="#model">Реклама</a>
     </nav>
 
     <a class="btn btn--sm btn--primary header__cta" href="#apply">Оставить заявку</a>
@@ -74,35 +124,42 @@
   <!-- ── HERO ───────────────────────────────────────────────────── -->
   <section class="hero" id="top">
     <div class="hero__ambient" aria-hidden="true"></div>
-    <div class="container hero__inner">
+    <div class="container hero__wrap">
+      <div class="hero__inner">
 
-      <p class="badge reveal">
-        <span class="badge__dot" aria-hidden="true"></span>
-        Telegram и медиа-проекты
-      </p>
+        <p class="badge reveal">
+          <span class="badge__dot" aria-hidden="true"></span>
+          Реклама · медиа · цифровые проекты
+        </p>
 
-      <h1 class="hero__title reveal">
-        Рекламное агентство<br class="br-lg">
-        <span class="accent-text">полного цикла</span>
-      </h1>
+        <h1 class="hero__title reveal">
+          Медиа-агентство<br class="br-lg">
+          <span class="accent-text">полного цикла</span>
+        </h1>
 
-      <p class="hero__lead lead reveal">
-        Более 300&nbsp;000 охватов в сети проектов. Реальные кейсы, живая аудитория
-        и стабильные результаты. Развиваем и монетизируем Telegram-каналы —
-        от анализа до стабильного потока заявок.
-      </p>
+        <p class="hero__lead lead reveal">
+          D.MEDIA помогает оценивать, развивать, монетизировать и масштабировать
+          Telegram-каналы, блоги и цифровые проекты. Вы работаете напрямую
+          с персональным менеджером — он организует и контролирует все процессы.
+        </p>
 
-      <div class="hero__actions reveal">
-        <a class="btn btn--primary btn--lg" href="#apply">
-          Отправить проект на оценку
-          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a class="btn btn--ghost btn--lg" href="#services">Что входит в услуги</a>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary btn--lg" href="#apply" data-service="Оценка проекта">
+            Получить оценку проекта
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#services">Смотреть услуги</a>
+        </div>
+
+        <p class="hero__note reveal">
+          Базовая оценка — бесплатно. Расширенный аудит — от&nbsp;500&nbsp;₽, только если он действительно нужен.
+        </p>
       </div>
 
-      <p class="hero__note reveal">
-        Оценка проекта — от&nbsp;500&nbsp;₽. Обязательный первый шаг перед началом работы.
-      </p>
+      <svg class="hero__mark" viewBox="150 150 952 952" aria-hidden="true" focusable="false">
+        <use href="#dm-stripes" fill="currentColor"/>
+        <use href="#dm-d" fill="#FFFFFF"/>
+      </svg>
     </div>
   </section>
 
@@ -120,16 +177,16 @@
           <dd class="metric__value">300&nbsp;000<span class="accent-text">+</span></dd>
         </div>
         <div class="metric">
-          <dt class="metric__label">Направления работы</dt>
-          <dd class="metric__value">5</dd>
+          <dt class="metric__label">Направления: START, MANAGEMENT, ADS</dt>
+          <dd class="metric__value">3</dd>
         </div>
         <div class="metric">
-          <dt class="metric__label">Оценка проекта</dt>
-          <dd class="metric__value">от&nbsp;500&nbsp;₽</dd>
+          <dt class="metric__label">Базовая оценка проекта</dt>
+          <dd class="metric__value">0&nbsp;₽</dd>
         </div>
         <div class="metric">
-          <dt class="metric__label">Каналов в управлении</dt>
-          <dd class="metric__value">Своя сетка</dd>
+          <dt class="metric__label">Комиссия с рекламной сделки</dt>
+          <dd class="metric__value">20–25<span class="accent-text">%</span></dd>
         </div>
       </dl>
     </div>
@@ -142,28 +199,29 @@
 
         <header class="about__head reveal">
           <p class="eyebrow">О нас</p>
-          <h2 class="section__title">Делаем из проекта источник дохода, а&nbsp;не просто канал</h2>
+          <h2 class="section__title">Не отдельные услуги, а&nbsp;система роста проекта</h2>
         </header>
 
         <div class="about__body reveal">
           <p class="lead">
-            Reach Media — команда, которая занимается развитием и монетизацией
-            Telegram-проектов.
+            D.MEDIA — рекламное и медиа-агентство: персональный менеджмент,
+            продвижение, аналитика и развитие цифровых проектов.
           </p>
           <p class="about__text">
-            Мы не просто «продаём рекламу». Мы выстраиваем систему целиком —
-            от анализа канала до стабильного потока заявок и роста.
-            Каждое решение опирается на цифры проекта, а не на общие советы.
+            Работаем в формате персонального сопровождения. Вы общаетесь напрямую
+            с менеджером, который организует и контролирует все рабочие процессы —
+            от первой оценки до рекламных интеграций. Каждое решение опирается
+            на цифры проекта, а не на общие советы.
           </p>
         </div>
 
       </div>
 
-      <ol class="flow reveal" aria-label="Как выстроена система работы">
-        <li class="flow__item"><span class="flow__num" aria-hidden="true">01</span>Анализ канала</li>
-        <li class="flow__item"><span class="flow__num" aria-hidden="true">02</span>Стратегия</li>
-        <li class="flow__item"><span class="flow__num" aria-hidden="true">03</span>Поток заявок</li>
-        <li class="flow__item"><span class="flow__num" aria-hidden="true">04</span>Рост проекта</li>
+      <ol class="flow reveal" aria-label="Как выстроена работа с проектом">
+        <li class="flow__item"><span class="flow__num" aria-hidden="true">01</span>Оценка</li>
+        <li class="flow__item"><span class="flow__num" aria-hidden="true">02</span>Развитие</li>
+        <li class="flow__item"><span class="flow__num" aria-hidden="true">03</span>Монетизация</li>
+        <li class="flow__item"><span class="flow__num" aria-hidden="true">04</span>Масштаб</li>
       </ol>
     </div>
   </section>
@@ -172,170 +230,453 @@
   <section class="section section--services" id="services">
     <div class="container">
       <header class="section__head reveal">
-        <p class="eyebrow">Наши услуги</p>
-        <h2 class="section__title">Пять направлений. Можно взять одно, можно&nbsp;— весь цикл</h2>
+        <p class="eyebrow">Услуги</p>
+        <h2 class="section__title">Три направления. Один менеджер на&nbsp;все задачи</h2>
         <p class="section__lead lead">
-          Собираем набор под задачу проекта. Если каналу не нужна какая-то услуга —
-          скажем об этом прямо на этапе оценки.
+          Услуги собраны по этапу, на котором находится проект. Можно взять одну
+          или весь цикл — если что-то проекту не нужно, скажем об этом на оценке.
         </p>
       </header>
 
-      <div class="cards">
+      <div class="dirs reveal" role="tablist" aria-label="Направления D.MEDIA">
+        <button class="dir" type="button" role="tab" id="tab-start"
+                aria-selected="true" aria-controls="dir-start">
+          <span class="dir__brand">D.MEDIA</span>
+          <span class="dir__name">START</span>
+          <span class="dir__desc">Оценка, запуск и упаковка проекта</span>
+          <span class="dir__count">2 услуги</span>
+        </button>
+        <button class="dir" type="button" role="tab" id="tab-management"
+                aria-selected="false" aria-controls="dir-management" tabindex="-1">
+          <span class="dir__brand">D.MEDIA</span>
+          <span class="dir__name">MANAGEMENT</span>
+          <span class="dir__desc">Персональный менеджмент, ведение и развитие</span>
+          <span class="dir__count">4 услуги</span>
+        </button>
+        <button class="dir" type="button" role="tab" id="tab-ads"
+                aria-selected="false" aria-controls="dir-ads" tabindex="-1">
+          <span class="dir__brand">D.MEDIA</span>
+          <span class="dir__name">ADS</span>
+          <span class="dir__desc">Реклама, интеграции и монетизация</span>
+          <span class="dir__count">4 услуги</span>
+        </button>
+      </div>
 
-        <article class="card reveal">
-          <div class="card__head">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
-            </span>
-            <h3 class="card__title">Менеджмент проектов</h3>
-            <span class="card__num" aria-hidden="true">01</span>
-          </div>
-          <p class="card__text">
-            Полное ведение канала: контроль процессов, развитие, стратегия.
-            Вы получаете результат и цифры, а не список задач.
-          </p>
-        </article>
+      <div class="dir-panels reveal">
 
-        <article class="card reveal">
-          <div class="card__head">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="m3 11 18-5v12L3 13v-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </span>
-            <h3 class="card__title">Закуп рекламы</h3>
-            <span class="card__num" aria-hidden="true">02</span>
-          </div>
-          <p class="card__text">
-            Поиск лучших площадок, переговоры, размещение с максимальной
-            эффективностью. Считаем стоимость подписчика, а не абстрактные охваты.
-          </p>
-        </article>
+        <!-- START ─────────────────────────────────────────────── -->
+        <div class="dir-panel" id="dir-start" role="tabpanel" aria-labelledby="tab-start" tabindex="0">
+          <h3 class="dir-panel__title">D.MEDIA START — запуск, оценка, упаковка и первоначальное развитие медиа-проектов</h3>
+          <div class="cards">
 
-        <article class="card reveal">
-          <div class="card__head">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 20h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-            </span>
-            <h3 class="card__title">Копирайтинг</h3>
-            <span class="card__num" aria-hidden="true">03</span>
-          </div>
-          <p class="card__text">
-            Создание продающих и вовлекающих текстов под вашу аудиторию.
-            Тексты, которые дочитывают до кнопки, а не пролистывают.
-          </p>
-        </article>
+            <article class="card" id="svc-audit">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6M8 13.5v-2M11 13.5v-5M14 13.5V10"/></svg>
+                </span>
+                <h4 class="card__title">Оценка и&nbsp;аудит проектов</h4>
+              </div>
+              <p class="card__text">
+                Смотрим на проект со стороны: состояние, сильные стороны, ошибки
+                и потенциал. Telegram-каналы, медиа-проекты, блоги и соцсети,
+                личные бренды, коммерческие проекты.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li><strong>Базовая оценка</strong> — состояние проекта, сильные стороны и перспективы</li>
+                  <li><strong>Расширенный аудит</strong> — ошибки, слабые места, оформление, позиционирование и контент</li>
+                  <li>Рекомендации по улучшению, развитию и монетизации</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <span class="card__price">Базовая — 0&nbsp;₽ · аудит 500–2&nbsp;500&nbsp;₽</span>
+                <a class="card__link" href="#apply" data-service="Оценка проекта">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
 
-        <article class="card reveal">
-          <div class="card__head">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M20 7h-9M14 17H5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="17" cy="17" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
-            </span>
-            <h3 class="card__title">Администрирование</h3>
-            <span class="card__num" aria-hidden="true">04</span>
-          </div>
-          <p class="card__text">
-            Поддержка проекта, контроль публикаций, работа с активностью.
-            Канал живёт по графику без вашего участия.
-          </p>
-        </article>
+            <article class="card" id="svc-launch">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 14.5 7 12c1.2-4.6 5-8.3 13-9-.7 8-4.4 11.8-9 13l-1.5-1.5Z"/><circle cx="14.5" cy="9.5" r="1.6"/><path d="M7 12H4l2.5-3.5H10M12 17v3l3.5-2.5V14M6 16c-1.6 1-2 3.5-2 4 .5 0 3-.4 4-2"/></svg>
+                </span>
+                <h4 class="card__title">Запуск медиа-проектов с&nbsp;нуля</h4>
+              </div>
+              <p class="card__text">
+                Помогаем создать и запустить новый цифровой проект — от первоначальной
+                идеи до полноценного запуска и дальнейшего развития.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Разработка концепции</li>
+                  <li>Позиционирование</li>
+                  <li>Оформление и упаковка</li>
+                  <li>Подготовка контента</li>
+                  <li>Рекламная стратегия на старт</li>
+                  <li>Дальнейшее развитие проекта</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Запуск проекта с нуля">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
 
-        <article class="card card--featured reveal">
-          <div class="card__head">
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M21 10.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M2.5 7.5 4 4h16l1.5 3.5A2 2 0 0 1 19.7 10H4.3a2 2 0 0 1-1.8-2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </span>
-            <h3 class="card__title">Работа под ключ</h3>
-            <span class="card__num" aria-hidden="true">05</span>
           </div>
-          <p class="card__text">
-            Берём проект и полностью доводим до результата. Все четыре направления
-            в одной связке, один ответственный за итог — вам не нужно ничего согласовывать
-            между подрядчиками.
-          </p>
-          <a class="card__link" href="#apply">
-            Обсудить проект
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </article>
+        </div>
+
+        <!-- MANAGEMENT ────────────────────────────────────────── -->
+        <div class="dir-panel" id="dir-management" role="tabpanel" aria-labelledby="tab-management" tabindex="0" hidden>
+          <h3 class="dir-panel__title">D.MEDIA MANAGEMENT — персональный менеджмент, сопровождение, ведение и развитие существующих проектов</h3>
+          <div class="cards">
+
+            <article class="card" id="svc-manager">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7.5" r="3.8"/><path d="M3 20c.8-3.7 3.6-5.6 7-5.6 1.4 0 2.7.3 3.8 1"/><path d="m15.5 18 2 2 4-4.5"/></svg>
+                </span>
+                <h4 class="card__title">Персональный менеджмент</h4>
+              </div>
+              <p class="card__text">
+                Персональный менеджер для владельцев проектов, блогеров
+                и предпринимателей. Берёт на себя организацию и контроль —
+                вы общаетесь с одним человеком.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Организация рабочих процессов</li>
+                  <li>Коммуникация с партнёрами</li>
+                  <li>Поиск исполнителей</li>
+                  <li>Контроль выполнения задач</li>
+                  <li>Организация сотрудничества</li>
+                  <li>Решение текущих рабочих вопросов</li>
+                  <li>Сопровождение проектов</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Персональный менеджмент">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card" id="svc-growth">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+                </span>
+                <h4 class="card__title">Развитие и&nbsp;ведение проектов</h4>
+              </div>
+              <p class="card__text">
+                Ведём проект и ищем новые точки роста: контент, активность
+                аудитории, публикации по графику и стратегия монетизации.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Разработка идей и концепций</li>
+                  <li>Улучшение существующего проекта</li>
+                  <li>Поиск новых направлений развития</li>
+                  <li>Повышение активности аудитории</li>
+                  <li>Развитие и улучшение контента</li>
+                  <li>Администрирование и контроль публикаций</li>
+                  <li>Стратегия монетизации</li>
+                  <li>Контроль выполнения поставленных задач</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Развитие и ведение проекта">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card" id="svc-suppliers">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M21 7.5 12 3 3 7.5v9L12 21l9-4.5v-9Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9M7.5 5.2l9 4.6"/></svg>
+                </span>
+                <h4 class="card__title">Работа с&nbsp;закупщиками и&nbsp;поставщиками</h4>
+              </div>
+              <p class="card__text">
+                Организуем закупку товаров и общение с поставщиками: находим,
+                согласовываем условия и сопровождаем заказ до конца.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Поиск подходящих поставщиков</li>
+                  <li>Подбор товаров по вашим требованиям</li>
+                  <li>Согласование условий закупки</li>
+                  <li>Коммуникация с закупщиками</li>
+                  <li>Сопровождение заказов</li>
+                  <li>Координация процесса закупки</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <span class="card__price">Условия — индивидуально</span>
+                <a class="card__link" href="#apply" data-service="Работа с закупщиками и поставщиками">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card card--featured" id="svc-turnkey">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M21 10.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M2.5 7.5 4 4h16l1.5 3.5A2 2 0 0 1 19.7 10H4.3a2 2 0 0 1-1.8-2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 14h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
+                <h4 class="card__title">Работа под ключ</h4>
+              </div>
+              <p class="card__text">
+                Берём проект целиком и доводим до результата: оценка, развитие,
+                реклама и монетизация в одной связке. Один ответственный за итог —
+                ничего не нужно согласовывать между подрядчиками.
+              </p>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Работа под ключ">
+                  Обсудить проект
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ADS ───────────────────────────────────────────────── -->
+        <div class="dir-panel" id="dir-ads" role="tabpanel" aria-labelledby="tab-ads" tabindex="0" hidden>
+          <h3 class="dir-panel__title">D.MEDIA ADS — реклама, рекламные интеграции, поиск рекламодателей, инфлюенс-маркетинг и управление рекламными кампаниями</h3>
+          <div class="cards">
+
+            <article class="card" id="svc-ad-manager">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m8.8 15.2 6.4-6.4"/><circle cx="9.3" cy="9.3" r="1.3"/><circle cx="14.7" cy="14.7" r="1.3"/></svg>
+                </span>
+                <h4 class="card__title">Рекламный менеджмент и&nbsp;монетизация</h4>
+              </div>
+              <p class="card__text">
+                Выступаем рекламным менеджером между рекламодателями и владельцами
+                площадок: находим рекламодателей, согласуем условия, контролируем выход.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Поиск рекламодателей для площадки</li>
+                  <li>Согласование условий и стоимости размещения</li>
+                  <li>Сопровождение сделки до выхода рекламы</li>
+                  <li>Контроль выполнения договорённостей</li>
+                  <li>Фиксированные тарифы для небольших площадок</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <span class="card__price">20–25% от&nbsp;успешной сделки</span>
+                <a class="card__link" href="#apply" data-service="Рекламный менеджмент и монетизация">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card" id="svc-strategy">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="m3 11 18-5v12L3 13v-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </span>
+                <h4 class="card__title">Рекламные стратегии и&nbsp;продвижение</h4>
+              </div>
+              <p class="card__text">
+                Индивидуальная стратегия продвижения для каналов, блогеров и компаний.
+                Считаем стоимость подписчика и клиента, а не абстрактные охваты.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Подбор рекламных площадок</li>
+                  <li>Составление рекламных стратегий</li>
+                  <li>Планирование рекламных кампаний</li>
+                  <li>Закуп рекламы и переговоры с площадками</li>
+                  <li>Подбор подходящих блогеров</li>
+                  <li>Организация рекламных интеграций</li>
+                  <li>Анализ результатов продвижения</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Рекламная стратегия и продвижение">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card" id="svc-creative">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 20h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </span>
+                <h4 class="card__title">Рекламные креативы и&nbsp;тексты</h4>
+              </div>
+              <p class="card__text">
+                Рекламные материалы и оригинальные идеи: баннеры, публикации
+                и продающие тексты, которые дочитывают до кнопки.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Рекламные баннеры</li>
+                  <li>Рекламные публикации</li>
+                  <li>Продающие и вовлекающие тексты</li>
+                  <li>Концепции рекламных кампаний</li>
+                  <li>Креативные идеи</li>
+                  <li>Оформление контента для соцсетей</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Рекламные креативы и тексты">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="card" id="svc-influence">
+              <div class="card__head">
+                <span class="card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19.5c.6-3.3 3.2-5 6.5-5s5.9 1.7 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.7 2.8 2.3 3 4.7"/></svg>
+                </span>
+                <h4 class="card__title">Инфлюенс-маркетинг</h4>
+              </div>
+              <p class="card__text">
+                Связываем рекламодателей с блогерами и владельцами медиа-площадок
+                и ведём сотрудничество от поиска до результата.
+              </p>
+              <details class="card__more">
+                <summary>Что входит</summary>
+                <ul class="card__list">
+                  <li>Поиск подходящих блогеров</li>
+                  <li>Подбор рекламных площадок</li>
+                  <li>Организация интеграций</li>
+                  <li>Согласование условий сотрудничества</li>
+                  <li>Сопровождение рекламных сделок</li>
+                  <li>Контроль выполнения договорённостей</li>
+                </ul>
+              </details>
+              <div class="card__foot">
+                <a class="card__link" href="#apply" data-service="Инфлюенс-маркетинг">
+                  Консультация
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ── ОЦЕНКА ─────────────────────────────────────────────────── -->
+  <!-- ── ОЦЕНКА И АУДИТ ─────────────────────────────────────────── -->
   <section class="section section--evaluation" id="evaluation">
 
-    <svg class="compass" viewBox="0 0 200 200" fill="none" aria-hidden="true">
-      <circle cx="100" cy="100" r="96" stroke="currentColor" stroke-width="1"/>
-      <circle cx="100" cy="100" r="87" stroke="currentColor" stroke-width="4" stroke-dasharray="1 7.55"/>
-      <circle cx="100" cy="100" r="72" stroke="currentColor" stroke-width="1"/>
-      <circle cx="100" cy="100" r="26" stroke="currentColor" stroke-width="1"/>
-      <g stroke="currentColor" stroke-width="1" opacity=".55">
-        <path d="M100 28v144M28 100h144"/>
-        <path d="m49 49 102 102M151 49 49 151"/>
-      </g>
-      <path d="M100 14 110 90 100 100 90 90Z" fill="currentColor"/>
-      <path d="M186 100 110 110 100 100 110 90Z" fill="currentColor" opacity=".5"/>
-      <path d="M100 186 90 110 100 100 110 110Z" fill="currentColor" opacity=".5"/>
-      <path d="M14 100 90 90 100 100 90 110Z" fill="currentColor" opacity=".5"/>
+    <svg class="watermark" viewBox="150 150 952 952" aria-hidden="true" focusable="false">
+      <use href="#dm-stripes" fill="currentColor"/>
     </svg>
 
     <div class="container">
 
       <header class="section__head reveal">
-        <p class="eyebrow eyebrow--accent">Как мы работаем</p>
+        <p class="eyebrow eyebrow--accent">Оценка и аудит</p>
         <h2 class="section__title">Работа начинается с&nbsp;оценки проекта</h2>
         <p class="section__lead lead">
-          Перед началом сотрудничества мы проводим обязательную оценку. Она позволяет
-          понять потенциал канала, выявить ошибки и построить стратегию роста
-          с конкретными рекомендациями. После оценки вы принимаете решение
-          о дальнейшей работе.
+          Смотрим на проект со стороны и честно говорим, в каком он состоянии.
+          Если всё хорошо — вы получаете оценку и не платите за аудит, который не нужен.
         </p>
       </header>
+
+      <div class="scope reveal">
+        <p class="scope__cap">Что оцениваем</p>
+        <ul class="scope__list">
+          <li>Telegram-каналы</li>
+          <li>Медиа-проекты</li>
+          <li>Блоги и соцсети</li>
+          <li>Личные бренды</li>
+          <li>Коммерческие и рекламные проекты</li>
+        </ul>
+      </div>
 
       <div class="eval">
 
         <div class="price-card reveal">
-          <p class="price-card__label">Стандартная оценка проекта</p>
-          <p class="price-card__value">500&nbsp;<span class="price-card__cur">₽</span></p>
+          <p class="price-card__label">Базовая оценка</p>
+          <p class="price-card__value">Бесплатно</p>
           <hr class="price-card__rule">
-          <p class="price-card__alt">
-            <strong>до&nbsp;1&nbsp;000&nbsp;₽</strong> — сложные проекты: сети каналов,
-            нестандартные ниши, углублённый разбор.
-          </p>
-          <p class="price-card__note">
-            Разовый платёж до начала работ. Не абонентская плата и не предоплата за услуги.
-          </p>
-          <a class="btn btn--primary btn--block" href="#apply">Отправить проект на оценку</a>
-        </div>
-
-        <div class="checklist reveal">
-          <h3 class="checklist__title">Что вы получаете</h3>
           <ul class="checklist__list">
             <li>
               <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span><strong>Анализ канала</strong> — охваты, вовлечённость, качество трафика и признаки накрутки.</span>
+              <span>Общее состояние проекта</span>
             </li>
             <li>
               <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span><strong>Разбор аудитории</strong> — кто вас читает и на что реагирует.</span>
+              <span>Сильные стороны</span>
             </li>
             <li>
               <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span><strong>Оценка монетизации</strong> — сколько проект зарабатывает сейчас и какой у него потолок.</span>
+              <span>Перспективы и точки роста</span>
             </li>
             <li>
               <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span><strong>Стратегия продвижения</strong> — какие услуги нужны проекту, а какие будут пустой тратой бюджета.</span>
-            </li>
-            <li>
-              <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span><strong>План действий</strong> — что делать в первую очередь, с ориентиром по бюджету и срокам.</span>
+              <span>Честный вывод — нужен ли проекту расширенный аудит</span>
             </li>
           </ul>
-          <p class="checklist__foot">
-            Без воды — только конкретика. Разбор остаётся у вас независимо от того,
-            продолжим мы работу или нет.
+          <p class="price-card__note">
+            Если проект в хорошем состоянии — на этом можно остановиться.
           </p>
+          <a class="btn btn--ghost btn--block" href="#apply" data-service="Оценка проекта">Отправить проект на оценку</a>
+        </div>
+
+        <div class="price-card price-card--key reveal">
+          <p class="price-card__label">Расширенный аудит</p>
+          <p class="price-card__value">500–2&nbsp;500&nbsp;<span class="price-card__cur">₽</span></p>
+          <hr class="price-card__rule">
+          <ul class="checklist__list">
+            <li>
+              <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Подробный анализ</strong> проекта</span>
+            </li>
+            <li>
+              <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Ошибки и слабые места</strong>, проблемы, которые мешают развитию</span>
+            </li>
+            <li>
+              <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Оформление и позиционирование</strong> — как проект выглядит для новой аудитории</span>
+            </li>
+            <li>
+              <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Контент и подача</strong> материала</span>
+            </li>
+            <li>
+              <svg class="tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Рекомендации</strong> по улучшению, развитию и монетизации</span>
+            </li>
+          </ul>
+          <p class="price-card__note">
+            Цена зависит от масштаба проекта, количества найденных проблем, сложности
+            анализа и объёма рекомендаций. Сумму называем до оплаты.
+          </p>
+          <a class="btn btn--primary btn--block" href="#apply" data-service="Расширенный аудит">Заказать аудит</a>
         </div>
 
       </div>
@@ -344,61 +685,82 @@
         <li class="step">
           <span class="step__num">Шаг 1</span>
           <h3 class="step__title">Заявка</h3>
-          <p class="step__text">Оставляете ник и ссылку на канал. Мы отвечаем и уточняем задачу.</p>
+          <p class="step__text">Оставляете контакт и ссылку на проект. Менеджер отвечает и уточняет задачу.</p>
         </li>
         <li class="step">
           <span class="step__num">Шаг 2</span>
-          <h3 class="step__title">Оценка</h3>
-          <p class="step__text">Вносите 500–1 000 ₽ и мы разбираем проект по всем метрикам.</p>
+          <h3 class="step__title">Базовая оценка</h3>
+          <p class="step__text">Даём общую оценку: состояние, сильные стороны и перспективы проекта.</p>
         </li>
         <li class="step">
           <span class="step__num">Шаг 3</span>
-          <h3 class="step__title">Разбор</h3>
-          <p class="step__text">Присылаем анализ, стратегию и план действий с конкретными шагами.</p>
+          <h3 class="step__title">Аудит — если нужен</h3>
+          <p class="step__text">Нужен глубокий разбор — называем стоимость заранее и делаем расширенный аудит.</p>
         </li>
         <li class="step">
           <span class="step__num">Шаг 4</span>
           <h3 class="step__title">Работа</h3>
-          <p class="step__text">Вы принимаете решение. Согласовываем объём услуг и стартуем.</p>
+          <p class="step__text">Выбираете направление и услуги. Дальше проект ведёт персональный менеджер.</p>
         </li>
       </ol>
 
     </div>
   </section>
 
-  <!-- ── КАК РАБОТАЕТ МЕНЕДЖЕР ──────────────────────────────────── -->
+  <!-- ── МОНЕТИЗАЦИЯ И РЕКЛАМНОЕ СОТРУДНИЧЕСТВО ─────────────────── -->
   <section class="section section--model" id="model">
     <div class="container">
 
       <header class="section__head reveal">
-        <p class="eyebrow eyebrow--accent">Как работает менеджер</p>
-        <h2 class="section__title">За менеджмент мы отдельно не&nbsp;берём</h2>
+        <p class="eyebrow eyebrow--accent">Монетизация и реклама</p>
+        <h2 class="section__title">Рекламный менеджер между рекламодателем и&nbsp;площадкой</h2>
         <p class="section__lead lead">
-          Мы не выставляем счёт за ведение проекта. Наш заработок — наценка
-          к стоимости размещения, и она не превышает&nbsp;$10. Всё, что вы платите
-          сверх цены площадки, — это она.
+          D.MEDIA организует рекламное сотрудничество между рекламодателями
+          и владельцами площадок. Мы не создаём необоснованных наценок — наша задача,
+          чтобы сделка была выгодной и прозрачной для обеих сторон.
         </p>
       </header>
 
+      <div class="deal reveal" role="group" aria-label="Схема рекламной сделки">
+        <div class="deal__node">
+          <span class="deal__role">Рекламодатель</span>
+          <span class="deal__hint">задача и бюджет</span>
+        </div>
+        <span class="deal__arrow" aria-hidden="true">
+          <svg viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h40m-5-5 5 5-5 5M44 16H4m5-5-5 5 5 5"/></svg>
+        </span>
+        <div class="deal__node deal__node--hub">
+          <img class="deal__logo" src="assets/logo.svg?v=3" alt="" width="40" height="40" loading="lazy" decoding="async">
+          <span class="deal__role">D.MEDIA</span>
+          <span class="deal__hint">подбор, согласование и контроль сделки</span>
+        </div>
+        <span class="deal__arrow" aria-hidden="true">
+          <svg viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h40m-5-5 5 5-5 5M44 16H4m5-5-5 5 5 5"/></svg>
+        </span>
+        <div class="deal__node">
+          <span class="deal__role">Владелец площадки</span>
+          <span class="deal__hint">аудитория и охваты</span>
+        </div>
+      </div>
+
       <dl class="model__grid reveal">
-        <div class="model__item">
-          <dt>Плата за ведение проекта</dt>
-          <dd>$0</dd>
-        </div>
         <div class="model__item model__item--key">
-          <dt>Наценка с одного размещения</dt>
-          <dd>до&nbsp;$10</dd>
+          <dt>Комиссия от успешно реализованной рекламной сделки</dt>
+          <dd>20–25%</dd>
         </div>
         <div class="model__item">
-          <dt>Разовая оценка на старте</dt>
-          <dd>500&nbsp;₽</dd>
+          <dt>Индивидуальный фиксированный тариф для небольших площадок</dt>
+          <dd>Фикс</dd>
+        </div>
+        <div class="model__item">
+          <dt>Скрытых и необоснованных наценок</dt>
+          <dd>Нет</dd>
         </div>
       </dl>
 
       <p class="model__note reveal">
-        Цену площадки вы видите как есть. Наценка одна, фиксированная и известна
-        заранее — никаких скрытых строк в счёте и абонентской платы за то,
-        что проект просто ведётся.
+        Точные условия зависят от охватов, характеристик канала и объёма работы —
+        называем их до старта. Комиссия берётся только с успешно реализованной сделки.
       </p>
 
     </div>
@@ -409,10 +771,14 @@
     <div class="container">
       <header class="section__head section__head--center reveal">
         <p class="eyebrow">Почему мы</p>
-        <h2 class="section__title">Четыре причины, а&nbsp;не четыре обещания</h2>
+        <h2 class="section__title">Шесть причин, а&nbsp;не шесть обещаний</h2>
       </header>
 
       <ul class="why">
+        <li class="why__item reveal">
+          <svg class="why__tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Персональный менеджер — один контакт на все задачи</span>
+        </li>
         <li class="why__item reveal">
           <svg class="why__tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>Работаем с реальными проектами</span>
@@ -423,11 +789,15 @@
         </li>
         <li class="why__item reveal">
           <svg class="why__tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Понимаем рынок Telegram изнутри</span>
+          <span>Понимаем рынок Telegram и медиа изнутри</span>
         </li>
         <li class="why__item reveal">
           <svg class="why__tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Работаем на результат, а не обещания</span>
+          <span>Прозрачные условия без необоснованных наценок</span>
+        </li>
+        <li class="why__item reveal">
+          <svg class="why__tick" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m20 6-11 11-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Работаем на результат, а не на обещания</span>
         </li>
       </ul>
     </div>
@@ -447,86 +817,116 @@
         <div class="faq__item">
           <h3>
             <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
-              <span>Почему оценка платная?</span>
+              <span>Сколько стоит оценка проекта?</span>
               <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </h3>
           <div class="faq__a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
-            <p>Разбор канала — это несколько часов работы: статистика, проверка трафика
-            на накрутки, анализ контента и расчёт экономики. Платный вход отсеивает
-            несерьёзные обращения и позволяет уделить каждому проекту реальное время,
-            а не отписаться шаблоном. 500 ₽ — меньше стоимости одного рекламного размещения.</p>
+            <p>Базовая оценка — бесплатно: смотрим проект и даём общую картину —
+            состояние, сильные стороны, перспективы. Расширенный аудит стоит
+            от 500 до 2 500 ₽. Цена зависит от масштаба проекта, количества проблем,
+            сложности анализа и объёма рекомендаций — точную сумму называем до оплаты.</p>
           </div>
         </div>
 
         <div class="faq__item">
           <h3>
             <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
-              <span>А если после оценки я не захочу работать дальше?</span>
+              <span>Обязательно заказывать расширенный аудит?</span>
               <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </h3>
           <div class="faq__a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
-            <p>Разбор остаётся у вас. Это самостоятельный документ с рекомендациями —
-            им можно пользоваться самому или передать другому подрядчику.
-            Решение о дальнейшей работе вы принимаете уже после оценки, без обязательств.</p>
+            <p>Нет. Если проект в хорошем состоянии, базовой оценки достаточно —
+            мы так и скажем. Аудит нужен, когда есть ошибки и проблемы, которые
+            мешают развитию, и нужен подробный план, как их исправить.</p>
           </div>
         </div>
 
         <div class="faq__item">
           <h3>
             <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
-              <span>От чего зависит цена — 500 или 1 000 ₽?</span>
+              <span>Как вы зарабатываете на рекламе?</span>
               <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </h3>
           <div class="faq__a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
-            <p>Стандарт — 500 ₽. До 1 000 ₽ цена поднимается на сложных проектах:
-            сеть из нескольких каналов, узкая ниша, углублённый разбор с расчётом
-            юнит-экономики. Точную сумму называем сразу после первого сообщения, до оплаты.</p>
+            <p>Как рекламный менеджер — комиссией 20–25% от успешно реализованной
+            рекламной сделки. Для небольших площадок возможен индивидуальный
+            фиксированный тариф. Условия зависят от охватов, характеристик канала
+            и объёма работы. Необоснованных наценок не делаем: задача — выгодное
+            и прозрачное сотрудничество для обеих сторон.</p>
           </div>
         </div>
 
         <div class="faq__item">
           <h3>
             <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
-              <span>Сколько стоит дальнейшая работа?</span>
+              <span>Кто будет вести мой проект?</span>
               <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </h3>
           <div class="faq__a" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
-            <p>За сам менеджмент мы отдельно не берём. Наш заработок — наценка
-            к стоимости размещения, не более $10. То есть вы платите за закуп
-            по цене площадки плюс эту наценку, и никакой абонентской платы
-            за ведение проекта сверху нет. Стоимость отдельных услуг — копирайтинга,
-            разового администрирования — обсуждаем после оценки, когда понятен объём.</p>
+            <p>Персональный менеджер. Вы общаетесь с ним напрямую — он организует
+            процессы, ставит задачи исполнителям и контролирует результат.
+            Переписываться с несколькими подрядчиками не придётся.</p>
           </div>
         </div>
 
         <div class="faq__item">
           <h3>
             <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
-              <span>С какими нишами работаете?</span>
+              <span>Сколько стоят остальные услуги?</span>
               <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </h3>
           <div class="faq__a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
-            <p>С большинством тематик Telegram. Не берём проекты, которые нарушают закон
-            или правила площадок, — такие каналы невозможно нормально продвигать,
-            и риск в итоге ложится на обе стороны.</p>
+            <p>Зависит от задачи и объёма. Стоимость развития и ведения, креативов,
+            запуска с нуля и работы с поставщиками называем после базовой оценки,
+            когда понятно, что именно нужно проекту. Можно взять одну услугу —
+            весь цикл покупать не обязательно.</p>
           </div>
         </div>
 
         <div class="faq__item">
           <h3>
             <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
-              <span>Сколько времени занимает оценка?</span>
+              <span>А если после аудита я не захочу работать дальше?</span>
               <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
           </h3>
           <div class="faq__a" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
-            <p>Обычно 1–2 дня с момента оплаты. Если проект крупный или это сеть каналов —
-            предупреждаем о сроке заранее.</p>
+            <p>Аудит остаётся у вас. Это самостоятельный разбор с рекомендациями —
+            им можно пользоваться самому или передать другому подрядчику.
+            Решение о дальнейшей работе вы принимаете без обязательств.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+              <span>С какими проектами работаете?</span>
+              <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </h3>
+          <div class="faq__a" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden>
+            <p>Telegram-каналы, медиа-проекты, блоги и соцсети, личные бренды,
+            коммерческие и рекламные проекты. Не берём проекты, которые нарушают закон
+            или правила площадок, — такие невозможно нормально продвигать,
+            и риск в итоге ложится на обе стороны.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <h3>
+            <button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">
+              <span>Сколько времени занимает оценка?</span>
+              <svg class="faq__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </h3>
+          <div class="faq__a" id="faq-a8" role="region" aria-labelledby="faq-q8" hidden>
+            <p>Базовая оценка — обычно 1–2 дня. Срок расширенного аудита зависит
+            от масштаба проекта — называем его заранее, вместе со стоимостью.</p>
           </div>
         </div>
 
@@ -541,7 +941,7 @@
 
       <ul class="trust reveal">
         <li>Быстрый ответ</li>
-        <li>Минимум формальностей</li>
+        <li>Персональный менеджер</li>
         <li>Работа напрямую</li>
       </ul>
 
@@ -549,7 +949,7 @@
 
         <div class="apply-card__body" id="apply-form-wrap">
           <p class="eyebrow eyebrow--accent">Оставить заявку</p>
-          <h2 class="apply__title">Заполните форму, чтобы получить оценку проекта</h2>
+          <h2 class="apply__title">Получите консультацию или оценку проекта</h2>
           <p class="apply__lead">
             После отправки откроется чат с менеджером — заявка уже будет вписана
             в сообщение, останется только нажать «отправить».
@@ -564,12 +964,39 @@
               <p class="field__err" id="name-err" hidden></p>
             </div>
 
+            <div class="field" id="service-field">
+              <label class="field__label" for="service">Что вас интересует</label>
+              <div class="field__select">
+                <select class="field__input" id="service" name="service">
+                  <option value="">Нужна консультация</option>
+                  <optgroup label="D.MEDIA START">
+                    <option value="Оценка проекта">Оценка проекта</option>
+                    <option value="Расширенный аудит">Расширенный аудит</option>
+                    <option value="Запуск проекта с нуля">Запуск проекта с нуля</option>
+                  </optgroup>
+                  <optgroup label="D.MEDIA MANAGEMENT">
+                    <option value="Персональный менеджмент">Персональный менеджмент</option>
+                    <option value="Развитие и ведение проекта">Развитие и ведение проекта</option>
+                    <option value="Работа с закупщиками и поставщиками">Работа с закупщиками и поставщиками</option>
+                    <option value="Работа под ключ">Работа под ключ</option>
+                  </optgroup>
+                  <optgroup label="D.MEDIA ADS">
+                    <option value="Рекламный менеджмент и монетизация">Рекламный менеджмент и монетизация</option>
+                    <option value="Рекламная стратегия и продвижение">Рекламная стратегия и продвижение</option>
+                    <option value="Рекламные креативы и тексты">Рекламные креативы и тексты</option>
+                    <option value="Инфлюенс-маркетинг">Инфлюенс-маркетинг</option>
+                  </optgroup>
+                </select>
+                <svg class="field__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+
             <div class="field">
-              <label class="field__label" for="channel">Ссылка на канал <span class="req" aria-hidden="true">*</span></label>
+              <label class="field__label" for="channel">Ссылка на проект <span class="field__opt">— если он уже есть</span></label>
               <input class="field__input" type="text" id="channel" name="channel"
-                     placeholder="t.me/yourchannel или @yourchannel" inputmode="url"
-                     aria-describedby="channel-hint channel-err" required>
-              <p class="field__hint" id="channel-hint">Приватный канал — пришлите инвайт-ссылку.</p>
+                     placeholder="t.me/channel, @ник или сайт" inputmode="url"
+                     aria-describedby="channel-hint channel-err">
+              <p class="field__hint" id="channel-hint">Telegram-канал, блог, соцсеть или сайт. Приватный канал — пришлите инвайт-ссылку.</p>
               <p class="field__err" id="channel-err" hidden></p>
             </div>
 
@@ -587,7 +1014,8 @@
             </button>
 
             <p class="form__note">
-              Ничего не спишется автоматически — стоимость оценки менеджер подтвердит в переписке.
+              Консультация и базовая оценка — бесплатно. Если понадобится платная услуга,
+              менеджер назовёт стоимость заранее.
             </p>
           </form>
         </div>
@@ -604,7 +1032,7 @@
           <a class="btn btn--primary btn--lg btn--block" id="apply-fallback" href="#" target="_blank" rel="noopener">
             Открыть чат в Telegram
           </a>
-          <button class="btn btn--ghost btn--block" type="button" id="apply-reset">Отправить ещё один проект</button>
+          <button class="btn btn--ghost btn--block" type="button" id="apply-reset">Отправить ещё одну заявку</button>
         </div>
 
       </div>
@@ -622,23 +1050,29 @@
   <div class="container footer__inner">
 
     <div class="footer__brand">
-      <a class="logo" href="#top" aria-label="Reach Media — наверх">
-        <img class="logo__mark" src="assets/logo.svg?v=2" alt="" width="34" height="34" decoding="async">
-        <span class="logo__text">Reach&nbsp;Media</span>
+      <a class="logo" href="#top" aria-label="D.MEDIA — наверх">
+        <img class="logo__mark" src="assets/logo.svg?v=3" alt="" width="34" height="34" loading="lazy" decoding="async">
+        <span class="logo__text">D.MEDIA</span>
       </a>
-      <p class="footer__tagline">Это про результат, а&nbsp;не про слова.</p>
+      <p class="footer__tagline">Оцениваем, развиваем и&nbsp;монетизируем проекты.</p>
       <p class="footer__desc">
-        Рекламное агентство полного цикла. Развитие и монетизация
-        Telegram- и медиа-проектов.
+        Рекламное и медиа-агентство: персональный менеджмент, продвижение,
+        аналитика и развитие цифровых проектов.
       </p>
     </div>
+
+    <nav class="footer__nav" aria-label="Направления">
+      <p class="footer__cap">Направления</p>
+      <a href="#tab-start">D.MEDIA START</a>
+      <a href="#tab-management">D.MEDIA MANAGEMENT</a>
+      <a href="#tab-ads">D.MEDIA ADS</a>
+    </nav>
 
     <nav class="footer__nav" aria-label="Разделы сайта">
       <p class="footer__cap">Разделы</p>
       <a href="#about">О нас</a>
-      <a href="#services">Услуги</a>
-      <a href="#evaluation">Оценка проекта</a>
-      <a href="#model">Как работает менеджер</a>
+      <a href="#evaluation">Оценка и аудит</a>
+      <a href="#model">Монетизация и реклама</a>
       <a href="#why">Почему мы</a>
       <a href="#faq">Вопросы</a>
     </nav>
@@ -662,11 +1096,11 @@
   </div>
 
   <div class="container footer__bottom">
-    <p>© <span id="year">2026</span> Reach Media</p>
+    <p>© <span id="year">2026</span> D.MEDIA</p>
     <p>Не является публичной офертой</p>
   </div>
 </footer>
 
-<script src="assets/app.js?v=2" defer></script>
+<script src="assets/app.js?v=3" defer></script>
 </body>
 </html>
